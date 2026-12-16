@@ -1,0 +1,17 @@
+{
+ "versao":"4.0.0",
+ "referencia":"Carinhanha-Editor-V2.mp4",
+ "motor":"hyperframes",
+ "min_planos_por_minuto":14,
+ "max_plano_s":6.0,
+ "min_fontes_distintas":3,
+ "min_blocos_documentais":2,
+ "min_legenda_s":1.0,
+ "max_legenda_s":4.2,
+ "max_linhas":2,
+ "max_caracteres_s":24,
+ "max_defasagem_s":0.05,
+ "lufs_min":-18.0,
+ "lufs_max":-14.0,
+ "pico_max":-1.0
+}
