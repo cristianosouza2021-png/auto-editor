@@ -1,0 +1,8 @@
+# Produção audiovisual • Em Pauta V4
+
+- Use work/v3/v3.py como entrada única. Para reportagem investigativa use pauta V4 com modo reportagem, planos, eixos e midias. Reserve --boletim para o modelo econômico curto legado quando solicitado. Em caso de incompatibilidade, interrompa e registre a causa. Nunca substitua o fluxo por cards em Pillow ou por render simplificado.
+- Mantenha independente o modo apresentador. Gestos, máscaras corporais e cortes de hesitação pertencem só à gravação pessoal. Vídeos de apoio não ativam esse modo.
+- Preserve originais, versões e backup antes de mudar código. Não instale, publique, envie mídia ou use referências privadas de voz sem autorização. Nunca envie ao GitHub material de apuração, documentos, gravações, modelos ou credenciais. Versione só código, configurações e templates autorizados em branch própria.
+- Verifique fontes, licenças, datas, números e privacidade de cada recorte. Diferencie estimativa, pagamento, simulação e opinião. Não reutilize imagens de outra pauta como prova. Identifique voz sintética.
+- Execute o fluxo de reportagem de work/v4. Use Piper, Auto-Editor para pausas, Faster Whisper, OpenMontage com HyperFrames e FFmpeg com libass. Chatterbox é opcional e separado. Não misture vozes ou acione clonagem automaticamente.
+- Antes de entregar, rode os testes de roteamento e de regressão. Compare quadros, ritmo, documentos ampliados, leitura, fontes, som e legendas com Carinhanha-Editor-V2.mp4 e com a última versão. Exija revisão visual, resultados de verificação e relato explícito de limitações. Um MP4 gerado sozinho não comprova qualidade.
